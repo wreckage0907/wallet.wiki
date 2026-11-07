@@ -1,0 +1,1 @@
+[Website](https://wreckage0907.github.io/wallet/) · [Issues](https://github.com/wreckage0907/wallet/issues) · [Privacy](https://wreckage0907.github.io/wallet/privacy.html) · [Terms](https://wreckage0907.github.io/wallet/terms.html)
